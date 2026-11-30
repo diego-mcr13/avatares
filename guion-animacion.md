@@ -81,7 +81,7 @@ El recorrido que pidió la IA en el primer análisis, **entero y en este orden**
 
 ## 4. Material
 
-Todo vive en `/Users/diego/Documents/avatares/`. Se copia (o convierte) a `public/video/` para Remotion.
+Todo vive en `/Users/diego/BoliviaSabe/avatares/`. Se copia (o convierte) a `public/video/` para Remotion.
 
 ### Presentaciones en persona (se conservan)
 
